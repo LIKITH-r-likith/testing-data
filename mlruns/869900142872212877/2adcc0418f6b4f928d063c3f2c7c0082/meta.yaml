@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/likith/Desktop/mlops_exam/mlruns/869900142872212877/2adcc0418f6b4f928d063c3f2c7c0082/artifacts
+end_time: 1777824617654
+entry_point_name: ''
+experiment_id: '869900142872212877'
+lifecycle_stage: active
+run_id: 2adcc0418f6b4f928d063c3f2c7c0082
+run_name: GradientBoosting
+run_uuid: 2adcc0418f6b4f928d063c3f2c7c0082
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777824617635
+status: 3
+tags: []
+user_id: likith

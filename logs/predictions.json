@@ -1,0 +1,6 @@
+{"timestamp": "2026-05-03 22:14:31.402917", "input": {"gpu_memory_gb": 32, "batch_size": 128, "model_params_millions": 800, "queue_depth": 6}, "prediction": 44.80022307444389}
+{"timestamp": "2026-05-03 22:14:34.628855", "input": {"gpu_memory_gb": 32, "batch_size": 128, "model_params_millions": 800, "queue_depth": 6}, "prediction": 44.80022307444389}
+{"timestamp": "2026-05-03 22:14:35.743180", "input": {"gpu_memory_gb": 32, "batch_size": 128, "model_params_millions": 800, "queue_depth": 6}, "prediction": 44.80022307444389}
+{"timestamp": "2026-05-03 22:14:53.093422", "input": {"gpu_memory_gb": 40, "batch_size": 64, "model_params_millions": 1500, "queue_depth": 8}, "prediction": 53.46223274814212}
+{"timestamp": "2026-05-03 22:14:53.585037", "input": {"gpu_memory_gb": 40, "batch_size": 64, "model_params_millions": 1500, "queue_depth": 8}, "prediction": 53.46223274814212}
+{"timestamp": "2026-05-03 22:14:53.808196", "input": {"gpu_memory_gb": 40, "batch_size": 64, "model_params_millions": 1500, "queue_depth": 8}, "prediction": 53.46223274814212}

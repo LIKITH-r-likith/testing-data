@@ -1,0 +1,6 @@
+artifact_location: file:///Users/likith/Desktop/mlops_exam/mlruns/869900142872212877
+creation_time: 1777823805701
+experiment_id: '869900142872212877'
+last_update_time: 1777823805701
+lifecycle_stage: active
+name: gpuforge-job-completion

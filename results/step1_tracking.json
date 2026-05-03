@@ -1,0 +1,22 @@
+{
+    "experiment_name": "gpuforge-job-completion",
+    "models": [
+        {
+            "name": "Ridge",
+            "mae": 2.660004253836861,
+            "rmse": 3.035626179110536,
+            "r2": 0.9803799833458764,
+            "mape": 8.249155391323542
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 2.422092289341537,
+            "rmse": 2.738610643977307,
+            "r2": 0.9840315274450742,
+            "mape": 6.926272976974844
+        }
+    ],
+    "best_model": "GradientBoosting",
+    "best_metric_name": "rmse",
+    "best_metric_value": 2.738610643977307
+}

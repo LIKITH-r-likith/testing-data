@@ -1,0 +1,23 @@
+{
+  "service": "FastAPI",
+  "port": 8500,
+  "endpoints": {
+    "status": "/status",
+    "estimate": "/estimate"
+  },
+  "input_schema": {
+    "gpu_memory_gb": "8-80",
+    "batch_size": "8-256",
+    "model_params_millions": "10-7000",
+    "queue_depth": "1-20"
+  },
+  "example_request": {
+    "gpu_memory_gb": 32,
+    "batch_size": 128,
+    "model_params_millions": 800,
+    "queue_depth": 6
+  },
+  "example_response": {
+    "prediction": 53.46
+  }
+}

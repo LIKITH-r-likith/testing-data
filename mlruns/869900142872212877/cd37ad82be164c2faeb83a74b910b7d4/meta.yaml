@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/likith/Desktop/mlops_exam/mlruns/869900142872212877/cd37ad82be164c2faeb83a74b910b7d4/artifacts
+end_time: 1777823805758
+entry_point_name: ''
+experiment_id: '869900142872212877'
+lifecycle_stage: active
+run_id: cd37ad82be164c2faeb83a74b910b7d4
+run_name: Ridge
+run_uuid: cd37ad82be164c2faeb83a74b910b7d4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777823805746
+status: 3
+tags: []
+user_id: likith
